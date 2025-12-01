@@ -22,5 +22,22 @@ Weapon Spawners
 
 <img width="876" height="309" alt="image" src="https://github.com/user-attachments/assets/c1a0e8cd-5671-402c-abca-3459620780e1" />
 
-Most people had said there were enough weapon spawners in the spawn area
+Most people had said there were enough weapon spawners in the spawn area 
 
+Most Favourite part of the level
+
+<img width="856" height="475" alt="image" src="https://github.com/user-attachments/assets/307db3d9-8a7b-48a3-a331-9832c1b620ca" />
+
+33% of the people said they like the spawn area where I have one way teleporters to minimise the spawn camping and many more.
+
+Change aspect of the game or experiences
+
+<img width="850" height="458" alt="image" src="https://github.com/user-attachments/assets/06fdd208-cef4-4d1e-9ef8-d81883209de5" />
+
+33% of the people said they want more cover as it still looks too open and can die easily.
+
+Least Favourite part of the level
+
+<img width="862" height="477" alt="image" src="https://github.com/user-attachments/assets/5ea202f7-7b91-43a2-892c-2fab7b2b2687" />
+
+21% of the people said the issues with the Capture Points.
