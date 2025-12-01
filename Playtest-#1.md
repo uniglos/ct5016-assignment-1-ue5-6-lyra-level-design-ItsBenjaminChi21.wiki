@@ -1,0 +1,1 @@
+Due to unknown circumstances, my level couldn't open due to the error so I wasn't able to collect the data that I needed to improve the gameplay. However, I didn't like how my map turned out because it looked really small and lots of corridors.
