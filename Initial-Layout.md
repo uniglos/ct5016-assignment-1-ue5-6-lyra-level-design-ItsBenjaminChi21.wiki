@@ -1,0 +1,8 @@
+I have started to white boxing in Unreal. I used the BSP or Binary Space Partitioning tool to start making the level. For the walls, I used the Box in the Geometry dropdown, I tweaked and reposition the walls to make sure that it is equal matched. The next part of the white boxing was to add the archway in the walls which I believe I struggled the most. I had to test different geometry shapes to suit the style of the temple to be placed on each wall archway.  I have moved different capture points to the designated areas. For example, Capture Point A is located at the left hand side of the map. Capture Point B is located in the middle of the map and Capture Point C is located at the right hand side of the map. I have to make sure that players won't be able to dash upwards to the top of the wall so I had to raise the walls up more. I added the weapon spawners for each designated areas and balance it out. I added different buildings Capture Point A and C.
+
+This is the result of the Initial Layout
+
+<img width="786" height="577" alt="image" src="https://github.com/user-attachments/assets/403433dd-187f-48a9-8cbc-4bc15a20ff70" />
+
+
+I have changed the project name from Chinese Wall to Chinese City as I feel like its more appropriate name for the overall theme of the level. Before the first playtest session, I had to make sure that the data asset for level is working fine when they load in from the main menu.
