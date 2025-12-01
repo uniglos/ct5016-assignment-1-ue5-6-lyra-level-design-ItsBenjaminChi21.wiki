@@ -7,3 +7,7 @@ For Capture Point A and C, I want to have it outdoor walls compared to my initia
 Another I want to add in the complete overhaul is the teleportation from the spawn area, I want to have it randomised between two capture points; A and C which leaves the B to walk in the archway. In the end, after I finished building capture point A, I decided to have a randomiser for the teleportation for all the capture points. I renamed the level again from Chinese City to Forbidden City and created a new data asset and updated the values to gain access to before the Playtest #2
 
 I had an issue whenever I copied and paste an geometries which lags the engine. So I made most of the buildings, bushes, trees into Static Meshes and its appropriate collision boxes so that I can place them anywhere which it won't lag anymore. I populated Point B with trees and building to add a bit more cover which I did with other points. I placed the shotguns and rifes in the spawn area so people can get into the action more quickly if they have weapons in the spawn area.
+
+Here is the end result of the level that I finished overhauling:
+
+<img width="908" height="339" alt="image" src="https://github.com/user-attachments/assets/caf20328-2677-4440-bc75-1404774a0b88" />
