@@ -4,7 +4,7 @@ Map Size
 
 <img width="857" height="320" alt="image" src="https://github.com/user-attachments/assets/ace4ecf1-6d1c-4344-b35b-1a640d50c68a" />
 
-I had mixture reviews about the map size being too big or just right.
+58% of the people have said that the map was too large.
 
 Recognisable Theme
 
@@ -41,3 +41,5 @@ Least Favourite part of the level
 <img width="862" height="477" alt="image" src="https://github.com/user-attachments/assets/5ea202f7-7b91-43a2-892c-2fab7b2b2687" />
 
 21% of the people said the issues with the Capture Points.
+
+Overall, the level was good but it would need few adjustments like making the map smaller, move stuff around and add more variation of cover around the map etc.
