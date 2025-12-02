@@ -9,3 +9,5 @@ One of many people said that during the round, they didn't see the other half of
 The final mechanic that I want to tweak is the melee damage, I set it to 10 per hit to minimise the instant melee upon feedback.
 
 Most people have stated they wanted more weapons and healthpacks to be added to the level. I have placed the small health packs into the paths of the buildings in the Capture Point B with weapons, directing them to take different routes to Point A or C. The big health packs are placed around the capture points with weapons.
+
+<img width="2105" height="782" alt="Final Iteration" src="https://github.com/user-attachments/assets/1bb96fbb-a475-4aa4-920b-29a4171b2c02" />
